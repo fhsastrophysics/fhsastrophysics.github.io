@@ -67,6 +67,7 @@
     25: { title: "The 2026 Nobel Prize in Physics",       meeting: 4,  type: "Lecture Notes", cat: "notes",    pages: 6, yr: "26", file: "2026-27/NobelPrize2026.pdf" },
     26: { title: "Light & Distance",                      meeting: 5,  type: "Lecture Notes", cat: "notes",    pages: 6, yr: "26", file: "2026-27/LightAndDistance.pdf" },
     27: { title: "Light & Distance: Group Packet",        meeting: 5,  type: "Worksheet",     cat: "practice", pages: 4, yr: "26", file: "2026-27/LightAndDistancePacket.pdf" },    28: { title: "Fast Radio Bursts",                     meeting: 6,  type: "Lecture Notes", cat: "notes",    pages: 7, yr: "26", file: "2026-27/FastRadioBursts.pdf" },
+    29: { title: "Semester Review Jeopardy",              meeting: 7,  type: "Review Notes",  cat: "notes",    pages: 4, yr: "26", file: "2026-27/SemesterReview.pdf" },
   };
 
   const MEETINGS = [
@@ -146,6 +147,10 @@
       slides: "", deckUrl: "https://www.canva.com/design/DAHbOgk8Arc/wmmXGUFAaiun9GHCwS6l5w/view?embed", notes: [28],
       summary: "A guest talk by Dr. Calvin Leung on fast radio bursts: using neutron stars and radio telescopes to find the missing matter.",
       topics: ["Fast Radio Bursts"] },
+    { n: 20, disp: "7", yr: "26", kind: "Review", short: "Semester Review Jeopardy", title: "Semester Review Jeopardy",
+      slides: "", deckUrl: "https://www.canva.com/design/DAHdAehNOH0/jj9buGvzBGSaU2rXu4waxQ/view?embed", notes: [29],
+      summary: "Our last meeting of the year: a team Jeopardy game reviewing the fall, from telescopes and aliens to light and distance, neutrinos, and deep space. We also shared how to sign up for the USAAAO and F=ma exams.",
+      topics: ["Semester Review", "Jeopardy", "USAAAO", "F=ma"] },
   ];
 
   const OFFICERS = [
