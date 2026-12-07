@@ -25,7 +25,7 @@ jobs:
           fetch-depth: 0
       - name: Promote site-launch to main when due
         env:
-          PUBLISH_AT: "2026-11-18T21:34:00Z"
+          PUBLISH_AT: "2026-12-09T21:34:00Z"
           GH_TOKEN: ${{ github.token }}
         run: |
           now=$(date -u +%s); due=$(date -u -d "$PUBLISH_AT" +%s)
