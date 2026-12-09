@@ -36,7 +36,8 @@
   {
     "id": "2627-7-recap",
     "sendAtUTC": "2026-12-09T21:35:00Z",
-    "sent": false,
-    "content": "@everyone Meeting Recap, Wednesday, December 9th:\n\nThanks to everyone who played our semester review Jeopardy! We went back over everything from this fall, from the Roman Space Telescope and the Fermi paradox to IceCube, parallax, and fast radio bursts. If you're interested in the USAAAO or the F=ma exam, sign up here: USAAAO https://forms.gle/LGk721vxR9Mj7Pcd9 , F=ma https://forms.gle/oDwhkAqLQcnwjuqs8\n\nSlides and review notes: https://fhsastrophysics.github.io/#meeting-2627-7\n\nHave a great winter break everybody, we hope to see you in January!"
+    "sent": true,
+    "content": "@everyone Meeting Recap, Wednesday, December 9th:\n\nThanks to everyone who played our semester review Jeopardy! We went back over everything from this fall, from the Roman Space Telescope and the Fermi paradox to IceCube, parallax, and fast radio bursts. If you're interested in the USAAAO or the F=ma exam, sign up here: USAAAO https://forms.gle/LGk721vxR9Mj7Pcd9 , F=ma https://forms.gle/oDwhkAqLQcnwjuqs8\n\nSlides and review notes: https://fhsastrophysics.github.io/#meeting-2627-7\n\nHave a great winter break everybody, we hope to see you in January!",
+    "sentAt": "2026-12-09T21:35:22.684354+00:00"
   }
 ]
